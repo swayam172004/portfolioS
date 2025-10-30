@@ -86,4 +86,4 @@ elif page == "Contact":
                 st.success("✅ Thank you! Your message has been sent successfully.")
 
     st.markdown("---")
-    st.write("📧 Email: yourname@example.com")
+    st.write("📧 Email: swayamsikharwar@gmail.com")
